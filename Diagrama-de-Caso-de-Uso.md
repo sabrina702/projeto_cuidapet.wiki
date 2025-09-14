@@ -25,6 +25,7 @@ O diagrama de caso de uso abaixo representa as principais interações entre **c
 
 ## 🔗 Diagrama de Caso de Uso (UML)
 
-```plantuml
-<img width="955" height="241" alt="diagrama de caso de uso" src="https://github.com/user-attachments/assets/38376532-b1c8-44ed-a803-e0fc9c1f9cbe" />
+<p align="center">
+  <img width="955" height="241" alt="diagrama de caso de uso" src="https://github.com/user-attachments/assets/38376532-b1c8-44ed-a803-e0fc9c1f9cbe" />
+</p>
 
