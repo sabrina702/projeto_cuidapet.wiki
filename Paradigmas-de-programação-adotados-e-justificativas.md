@@ -27,5 +27,3 @@ O projeto segue boas práticas de engenharia de software, utilizando:
 - **Agregação:** `Carrinho o-- Item`  
 - **Dependência:** `Cliente` e `Funcionario` utilizam `FormPagamento` e `Sessao`
 ***
-<img width="1062" height="628" alt="Diagrama de Classe 2" src="https://github.com/user-attachments/assets/e7841f7f-cfef-4dfb-8312-4f12cbdda17f" />
-
